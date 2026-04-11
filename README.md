@@ -1,4 +1,4 @@
-# ShieldRide 🛡️
+# Nexora 🛡️
 
 ### AI-Powered Parametric Income Protection for Blinkit Delivery Partners
 
@@ -11,7 +11,8 @@
 > "When it rains in Koramangala, Ravi loses ₹700.
 > ShieldRide ensures that loss is covered before he even checks his phone."
 
-Demo of our application can be seen through this link: [Sheild-ride.vercel.app](https://sheild-ride.vercel.app/)
+Demo of our application can be seen through this link: https://nexora-app-theta.vercel.app/ 
+
 
 ***
 
@@ -51,7 +52,7 @@ India's gig workforce stands at 12 million workers today and is projected to cro
 The Sabka Bima, Sabki Raksha Bill 2025 - India's most significant insurance reform legislation - explicitly promotes parametric and micro-insurance for informal and gig workers as a national priority. The regulatory window is open. The market need is documented at the highest levels of government. The product does not exist yet.
 
 
-**ShieldRide focuses on Q-Commerce because it is the segment where parametric income protection is most urgently needed, most technically feasible, and most commercially viable.**
+**Nexora focuses on Q-Commerce because it is the segment where parametric income protection is most urgently needed, most technically feasible, and most commercially viable.**
 
 ### Why Q-Commerce Beats Every Other Sector
 
@@ -120,7 +121,7 @@ Ravi manages his entire financial life via UPI on his phone, is not comfortable 
 
 ---
 
-### Ravi's Disruption Day - Before ShieldRide
+### Ravi's Disruption Day - Before Nexora
 
 ```
 07:30  Ravi logs in. Sky looks dark.
@@ -135,7 +136,7 @@ Ravi manages his entire financial life via UPI on his phone, is not comfortable 
 
 ---
 
-### Ravi's Disruption Day - With ShieldRide
+### Ravi's Disruption Day - With Nexora
 
 ```
 08:47  IMD API detects 28mm/hr rainfall sustained in pincode 560034
@@ -150,7 +151,7 @@ Ravi manages his entire financial life via UPI on his phone, is not comfortable 
 08:49  ₹180 UPI credit initiated via payment gateway
 08:49  WhatsApp notification delivered to Ravi:
 
-       "ShieldRide 🛡️: Heavy rain detected in Koramangala.
+       "Nexora 🛡️: Heavy rain detected in Koramangala.
         Your income protection of ₹180 has been credited
         to your UPI account. No action needed from you.
         Stay safe and dry. - Team ShieldRide"
@@ -161,7 +162,7 @@ The entire pipeline ran in 97 seconds.
 
 ## Product in One Line
 
-> **ShieldRide is an AI-powered parametric income protection layer for Blinkit delivery partners, auto-paying riders within 2 minutes whenever weather, air, network, or platform events make them unable to work - with zero claim forms and zero English literacy required.**
+> **Nexora is an AI-powered parametric income protection layer for Blinkit delivery partners, auto-paying riders within 2 minutes whenever weather, air, network, or platform events make them unable to work - with zero claim forms and zero English literacy required.**
 
 ShieldRide turns objective, independently verifiable external data (IMD, CPCB, IODA, Blinkit APIs, PPAC) into automatic micro-payouts that replace Ravi's daily earnings on days he cannot work.
 
@@ -538,7 +539,7 @@ ShieldRide's onboarding is built around the same pattern.
 Ravi receives a WhatsApp message from ShieldRide during his Blinkit
 partner onboarding:
 ```
-"ShieldRide 🛡️: Protect your income on bad weather days.
+"Nexora 🛡️: Protect your income on bad weather days.
  Tap to set up in 60 seconds - no documents needed.
  [LINK]"
 ```
@@ -650,7 +651,7 @@ flowchart TD
 
 ### The Promise
 
-In ShieldRide, **the event is the claim**: riders should receive money without needing to understand or operate traditional insurance workflows.
+In Nexora, **the event is the claim**: riders should receive money without needing to understand or operate traditional insurance workflows.
 
 ### Claim Flow - Sequence Diagram
 
@@ -761,7 +762,7 @@ WORKER NOTIFICATION
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 WhatsApp message delivered via Twilio sandbox:
 
-"ShieldRide 🛡️: [Trigger type] detected in your zone.
+"Nexora 🛡️: [Trigger type] detected in your zone.
  Your income protection of ₹[amount] has been credited
  to your UPI. No action needed. Stay safe.
  Claim ID: SHR-2026-04471"
@@ -838,7 +839,7 @@ Showing net benefit vs. premium paid makes the value proposition tangible and bu
 
 ### Dashboard B - Insurer Dashboard (Web)
 
-This is where ShieldRide differs most significantly from every other team.
+This is where Nexora differs most significantly from every other team.
 Most dashboards are reporting tools. Real insurers need forward-looking intelligence for reserve management, risk pricing, and regulatory compliance.
 
 ShieldRide's insurer dashboard is built around six panels:
@@ -881,7 +882,7 @@ Color-coded in real time: green band (60–70%), yellow warning (<50% or >80%), 
 
 **Panel 3 - Forward-Looking Reserve Forecast (The Key Differentiator)**
 
-This panel is the novelty of ShieldRide's insurer dashboard.
+This panel is the novelty of Nexora's insurer dashboard.
 
 ```
 ┌────────────────────────────────────────────────┐
@@ -1291,7 +1292,7 @@ SHIELDRIDE
 
 ## 12. Regulatory & Compliance
 
-ShieldRide is framed to be compatible with IRDAI's sandbox and micro-insurance regulations and with the Sabka Bima, Sabki Raksha Bill 2025's emphasis on gig-worker protection.
+Nexora is framed to be compatible with IRDAI's sandbox and micro-insurance regulations and with the Sabka Bima, Sabki Raksha Bill 2025's emphasis on gig-worker protection.
 
 Key points:
 
@@ -1304,7 +1305,7 @@ Key points:
 
 ## 13. Out of Scope (By Design)
 
-ShieldRide explicitly does **not** attempt to:
+Nexora explicitly does **not** attempt to:
 
 - Replace or duplicate existing health/accident insurance from Blinkit/Zomato.
 - Cover asset damage (vehicles, phones, bags, etc.).
@@ -1524,7 +1525,7 @@ Soft Hold triggered
 50% of claim value paid immediately to worker UPI
         ↓
 WhatsApp to worker:
-"ShieldRide 🛡️: We have credited ₹[50% amount] to your UPI
+"Nexora 🛡️: We have credited ₹[50% amount] to your UPI
  immediately while we verify your claim.
  The remaining ₹[50% amount] will be released by [time + 2hrs].
  Claim ID: SHR-2026-04471. No action needed from you."
